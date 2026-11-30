@@ -1,0 +1,13 @@
+{
+ "figure2": {
+  "dataset": "FD001",
+  "unit": 46,
+  "life": 256.0,
+  "trig_G": 247.0,
+  "trig_Q01": 240.0,
+  "tau_G": 21.0,
+  "tau_Q01": 18.0,
+  "alarm": 167.0,
+  "n_candidates": 8
+ }
+}
